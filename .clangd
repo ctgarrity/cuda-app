@@ -1,0 +1,11 @@
+CompileFlags:
+  Add:
+    - -x
+    - cuda
+    - --cuda-path=/opt/cuda
+  Remove:
+    - -forward-unknown-to-host-compiler
+    - --options-file
+    - "CMakeFiles*"
+    - -arch=*
+    - -rdc=*
